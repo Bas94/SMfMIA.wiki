@@ -6,7 +6,7 @@ vorteilhaft:
 - vorrangig starker Kontrast und Homogenität der des Lebergewebes (sowohl in prä- als auch intraoperativen Daten)
 - verhältnismäßig glatte Organränder (Oberfläche im 3D)
 - kompaktes Organ mit nur einer Oberfläche, vollständig separiert von anderen Strukturen
-_(Achtung, größtenteils. Die hintere Hohlvene wirkt teilweise stark verschlungen und die Gallenblase liegt unterhalb des Organs sehr nah, siehe Bild)_![](https://images02.netdoktor.at/images_neu_content_verdauungssystem.jpg/articletextwide/2824)
+_(Achtung, größtenteils. Die hintere Hohlvene wirkt teilweise stark verschlungen und die Gallenblase liegt unterhalb des Organs sehr nah, siehe Bilder)_![](https://images02.netdoktor.at/images_neu_content_verdauungssystem.jpg/articletextwide/2824)![](https://i.pinimg.com/474x/7a/ba/b2/7abab2eb0a404cbbe546f86756db55bd--healthy-liver-healthy-tips.jpg)
 
 problematisch:
 - häufig lokal beschränktes starkes Rauschen
