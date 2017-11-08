@@ -3,7 +3,7 @@ Herausgearbeitete Informationen sind speziell auf die eigene Implementierungside
 
 ## Welche Informationen der Daten sind nutzbar?
 vorteilhaft:
-- vorrangig starker Kontrast und Homogenität der des Lebergewebes (sowohl in prä- als auch intraoperativen Daten)
+- vorrangig starke Intensitäten des Lebergewebes gegenüber anderen Strukturen (sowohl in prä- als auch intraoperativen Daten)
 - verhältnismäßig glatte Organränder (Oberfläche im 3D)
 - kompaktes Organ mit nur einer Oberfläche, vollständig separiert von anderen Strukturen
 _(Achtung, größtenteils. Die hintere Hohlvene wirkt teilweise stark verschlungen und die Gallenblase liegt unterhalb des Organs sehr nah, siehe Bilder)_![](https://images02.netdoktor.at/images_neu_content_verdauungssystem.jpg/articletextwide/2824)![](https://i.pinimg.com/474x/7a/ba/b2/7abab2eb0a404cbbe546f86756db55bd--healthy-liver-healthy-tips.jpg)
@@ -20,7 +20,7 @@ des Weiteren gegeben:
 
 
 ## Wie könnte man diese Informationen nutzen?
-- Kontrast (außerhalb) und Homogenität (innerhalb) der Leber erlauben visuelle Abgrenzung zu umliegenden Strukturen   
+- starke Intensitäten erlauben visuelle Abgrenzung zu umliegenden Strukturen   
 --> Nutzung der Kanteninformationen via Gradienten (Datenterm)    
 --> Nutzung häufig innerhalb der Maske auftretender Grauwerte, z.B. zur Initialisierung von Parametern für Vorverarbeitung oder Segmentierung
 - lokal auftretende Störungen ausgleichen:
